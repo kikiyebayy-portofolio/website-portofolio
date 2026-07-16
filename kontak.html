@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Saya - Yahya Baihaqi</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-layout { display: grid; grid-template-columns: 1fr; gap: 3rem; margin-top: 2rem; }
+        @media(min-width: 768px) { .contact-layout { grid-template-columns: 0.8fr 1.2fr; } }
+        .info-link { display: flex; align-items: center; gap: 1rem; color: #9ca3af; margin-bottom: 1.5rem; }
+        .info-link i { color: #2563eb; font-size: 1.25rem; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <span class="nav-logo">YAHYA BAIHAQI</span>
+            <div class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="portofolio.html">Portofolio</a>
+                <a href="kontak.html" style="color: #2563eb;">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <h1 class="section-title">Hubungi <span class="text-gradient">Saya</span></h1>
+        <p class="section-desc">Mari berdiskusi mengenai kolaborasi proyek teknologi, riset akademik, atau peluang kerja.</p>
+
+        <div class="contact-layout">
+            <!-- Informasi Media Sosial -->
+            <div>
+                <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 1.5rem;">Saluran Komunikasi</h3>
+                
+                <div class="info-link">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>yahya.baihaqi@student.com</span>
+                </div>
+                <div class="info-link">
+                    <i class="fa-brands fa-github"></i>
+                    <span>github.com/yahyabahya</span>
+                </div>
+                <div class="info-link">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>linkedin.com/in/yahyabahya</span>
+                </div>
+            </div>
+
+            <!-- Form Pengiriman Pesan -->
+            <div class="tech-card">
+                <form onsubmit="event.preventDefault(); alert('Terima kasih! Pesan Anda telah sukses terkirim ke sistem Yahya Baihaqi.');">
+                    <div class="form-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" class="form-control" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Alamat Email</label>
+                        <input type="email" class="form-control" placeholder="nama@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Pesan</label>
+                        <textarea class="form-control" rows="5" placeholder="Tuliskan detail maksud atau keperluan Anda di sini..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Kirim Pesan Elektronik</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Yahya Baihaqi. Portofolio Mahasiswi Teknologi.</p>
+    </footer>
+
+</body>
+</html>

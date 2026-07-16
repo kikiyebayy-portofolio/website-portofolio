@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yahya Baihaqi - Home</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            min-height: calc(100vh - 160px);
+            padding: 2rem;
+        }
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+        @media(min-width: 768px) {
+            .hero-title { font-size: 5rem; }
+        }
+        .hero-desc {
+            font-size: 1.25rem;
+            color: #9ca3af;
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+        }
+        .btn-cta {
+            background: #2563eb;
+            color: #fff;
+            padding: 0.8rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .btn-cta:hover {
+            background: #1d4ed8;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <span class="nav-logo">YAHYA BAIHAQI</span>
+            <div class="nav-links">
+                <a href="index.html" style="color: #2563eb;">Beranda</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="portofolio.html">Portofolio</a>
+                <a href="kontak.html">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN HERO CONTENT -->
+    <div class="container">
+        <section class="hero-section">
+            <span class="badge">Selamat Datang di Ruang IT Saya</span>
+            <h1 class="hero-title">
+                Halo, saya <br><span class="text-gradient">Yahya Baihaqi</span>
+            </h1>
+            <p class="hero-desc">
+                Mahasiswi program studi teknologi yang fokus pada pengembangan sistem, database, dan arsitektur jaringan.
+            </p>
+            <div>
+                <a href="portofolio.html" class="btn-cta">
+                    Lihat Portofolio <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Yahya Baihaqi. Portofolio Mahasiswi Teknologi.</p>
+    </footer>
+
+</body>
+</html>

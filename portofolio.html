@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Yahya Baihaqi</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .portfolio-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+        @media(min-width: 768px) { .portfolio-grid { grid-template-columns: 1fr 1fr; } }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <span class="nav-logo">YAHYA BAIHAQI</span>
+            <div class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="portofolio.html" style="color: #2563eb;">Portofolio</a>
+                <a href="kontak.html">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <h1 class="section-title">Tech <span class="text-gradient">Portfolio</span></h1>
+        <p class="section-desc">Koleksi tugas praktek instrumentasi, rekayasa perangkat lunak, dan arsitektur data.</p>
+
+        <div class="portfolio-grid">
+            <!-- Proyek Jaringan -->
+            <div class="tech-card">
+                <span class="badge">Networking</span>
+                <h3 style="font-size: 1.25rem; font-weight: 850; margin-bottom: 0.5rem;">Simulasi Topologi Cisco Packet Tracer</h3>
+                <p style="color: #9ca3af; font-size: 0.9rem;">Perancangan skema jaringan LAN interaktif (Topologi Star, Ring, Bus), implementasi Access Control List (ACL), pembagian subnetting IP, serta penyelesaian galat *Request Time Out*.</p>
+                <div class="tech-tags">
+                    <span class="tag">Cisco iOS</span>
+                    <span class="tag">Router & Switch</span>
+                    <span class="tag">Network Admin</span>
+                </div>
+            </div>
+
+            <!-- Proyek Pemrograman -->
+            <div class="tech-card">
+                <span class="badge">Development</span>
+                <h3 style="font-size: 1.25rem; font-weight: 850; margin-bottom: 0.5rem;">Sistem Transaksi OOP & Aplikasi Mobile</h3>
+                <p style="color: #9ca3af; font-size: 0.9rem;">Pembuatan program logis sistem kasir/pembayaran menggunakan skema OOP Python, komparasi fungsionalitas server vs desktop, serta analisis mendalam arsitektur mobile Android.</p>
+                <div class="tech-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">C#</span>
+                    <span class="tag">OOP Logic</span>
+                </div>
+            </div>
+
+            <!-- Proyek Database -->
+            <div class="tech-card">
+                <span class="badge">Database</span>
+                <h3 style="font-size: 1.25rem; font-weight: 850; margin-bottom: 0.5rem;">Relasi Database Sekolah (db_sekolah)</h3>
+                <p style="color: #9ca3af; font-size: 0.9rem;">Konstruksi database relasional terstruktur menggunakan engine MySQL melalui XAMPP kontrol panel. Mengoptimalkan sambungan data antar tabel siswa dan kelas lewat relasi *Foreign Key*.</p>
+                <div class="tech-tags">
+                    <span class="tag">MySQL</span>
+                    <span class="tag">XAMPP Server</span>
+                    <span class="tag">SQL Query</span>
+                </div>
+            </div>
+
+            <!-- Proyek Cloud Security -->
+            <div class="tech-card">
+                <span class="badge">Cloud & Sec</span>
+                <h3 style="font-size: 1.25rem; font-weight: 850; margin-bottom: 0.5rem;">Analisis Cloud Security StreamFlix</h3>
+                <p style="color: #9ca3af; font-size: 0.9rem;">Studi kasus arsitektur sistem cloud berskala besar menggunakan platform AWS Elastic Beanstalk untuk mitigasi kerentanan keamanan siber dan implementasi firewall web aplikasi.</p>
+                <div class="tech-tags">
+                    <span class="tag">AWS Cloud</span>
+                    <span class="tag">WAF Security</span>
+                    <span class="tag">Monolithic System</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Yahya Baihaqi. Portofolio Mahasiswi Teknologi.</p>
+    </footer>
+
+</body>
+</html>

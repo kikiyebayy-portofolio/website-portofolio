@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Saya - Yahya Baihaqi</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .grid-layout { display: grid; grid-template-columns: 1fr; gap: 3rem; margin-top: 2rem; }
+        @media(min-width: 768px) { .grid-layout { grid-template-columns: 1.2fr 0.8fr; } }
+        .skill-bar { background: #111; height: 8px; border-radius: 99px; margin-top: 0.5rem; border: 1px solid #1f2937; overflow: hidden;}
+        .skill-progress { background: #2563eb; height: 100%; rounded: 99px; }
+        .skill-item { margin-bottom: 1.5rem; }
+        .skill-info { display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <span class="nav-logo">YAHYA BAIHAQI</span>
+            <div class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="tentang.html" style="color: #2563eb;">Tentang</a>
+                <a href="portofolio.html">Portofolio</a>
+                <a href="kontak.html">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container">
+        <h1 class="section-title">Tentang <span class="text-gradient">Saya</span></h1>
+        <p class="section-desc">Eksplorasi akademik dan dedikasi saya di bidang teknologi informasi.</p>
+
+        <div class="grid-layout">
+            <!-- Cerita / Narasi -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem; color: #9ca3af;">
+                <p>
+                    Halo! Saya <strong>Yahya Baihaqi</strong>, seorang mahasiswi program studi teknologi yang memiliki antusiasme mendalam terhadap infrastruktur jaringan, manajemen data, dan rekayasa perangkat lunak. 
+                </p>
+                <p>
+                    Perjalanan akademik saya dipenuhi dengan eksplorasi praktis mulai dari merancang arsitektur jaringan lokal terdistribusi, mengamankan server, hingga mengembangkan aplikasi berorientasi objek. Saya percaya bahwa teknologi adalah instrumen terbaik untuk menyederhanakan masalah kompleks menjadi solusi yang efisien dan adaptif.
+                </p>
+                <p>
+                    Melalui portofolio digital ini, saya mendokumentasikan setiap tugas besar, studi kasus, dan kompetensi teknis yang saya asah demi mempersiapkan diri menjadi profesional IT yang tangguh di masa depan.
+                </p>
+            </div>
+
+            <!-- Bagian Skill & Kemampuan -->
+            <div class="tech-card">
+                <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 1.5rem; color: #fff;">Keahlian Inti</h3>
+                
+                <div class="skill-item">
+                    <div class="skill-info"><span>Networking (Cisco iOS)</span><span style="color: #60a5fa;">85%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info"><span>Python & C# (OOP)</span><span style="color: #60a5fa;">80%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info"><span>Database MySQL / XAMPP</span><span style="color: #60a5fa;">78%</span></div>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 78%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Yahya Baihaqi. Portofolio Mahasiswi Teknologi.</p>
+    </footer>
+
+</body>
+</html>
